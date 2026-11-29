@@ -10,6 +10,7 @@ train/
 test/
 manual/
 features/
+data
 /results/clip_features.npz
 /results/resnet50_features.npz
 /results/fer2013_subconjunto.zip
@@ -17,3 +18,8 @@ features/
 
 # Virtual environments
 .venv
+/results/demo_svm_clip.joblib
+/results/demo_svm_hog.joblib
+/results/face_detection_yunet_2023mar.onnx
+captura_*.png
+!presentacion.pdf

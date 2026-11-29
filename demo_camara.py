@@ -200,12 +200,15 @@ class EmotionModels:
         order = [list(model.classes_).index(c) for c in CLASSES]
         return proba[order]
 
-    def predict(self, face_48):
+    def embed(self, face_48):
+        """Embedding de CLIP normalizado, igual que en el cuaderno."""
         with torch.inference_mode():
             batch = self.clip_preprocess(Image.fromarray(face_48).convert("RGB"))
             emb = self.clip_model.encode_image(batch.unsqueeze(0)).float()
-            emb = (emb / emb.norm(dim=-1, keepdim=True)).numpy().astype(np.float32)
+            return (emb / emb.norm(dim=-1, keepdim=True)).numpy().astype(np.float32)
 
+    def predict(self, face_48):
+        emb = self.embed(face_48)
         logits = 100.0 * (emb @ self.text_embeddings.T)[0]
         zs = np.exp(logits - logits.max())
         zs /= zs.sum()
