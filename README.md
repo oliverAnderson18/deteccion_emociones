@@ -2,6 +2,8 @@
 
 **Grupo M:** Makar Isaev y Oliver Anderson Llorens
 
+Reto: ¿qué emociones confundimos también los humanos? ¿Cuánto ruido tienen las etiquetas?
+
 Clasificación de expresiones faciales en imágenes de 48 x 48 píxeles. Comparamos los errores de los modelos con nuestras anotaciones de 60 caras.
 
 [Abrir `develop.ipynb` en Google Colab](https://colab.research.google.com/github/oliverAnderson18/deteccion_emociones/blob/master/develop.ipynb)
