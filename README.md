@@ -12,6 +12,8 @@ Clasificación de expresiones faciales en imágenes de 48 x 48 píxeles. Compara
 
 [FER-2013 (Kaggle)](https://www.kaggle.com/datasets/msambare/fer2013) contiene 35.887 imágenes en gris de siete emociones.
 
+Según Kaggle, FER-2013 usa [Open Database License 1.0 (ODbL)](https://opendatacommons.org/licenses/odbl/1-0/) para la base de datos y [Database Contents License 1.0 (DbCL)](https://opendatacommons.org/licenses/dbcl/1-0/) para su contenido.
+
 Limpiamos el dataset con dHash. Descartamos las 12 imágenes completamente negras (11 de train y 1 de test): como no tienen ningún cambio de brillo, su huella es todo ceros. También quitamos las imágenes repetidas, que comparten huella, y dejamos una de cada grupo. Si una imagen está repetida entre train y test, conservamos la de test para evitar fugas de datos. El subconjunto final tiene 6.456 imágenes (5.076 de train y 1.380 de test): 1.000 por emoción, salvo `disgust`, con las 456 que quedan tras la limpieza.
 
 | Descarga (OneDrive) | Contenido | Tamaño |
