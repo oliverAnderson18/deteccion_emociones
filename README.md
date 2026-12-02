@@ -57,5 +57,5 @@ En local, instala las dependencias con `python -m pip install -r requirements.tx
 
 ## Demo
 
-**Vídeo de la demo:** [ver en Google Drive](https://drive.google.com/file/d/1t3wE3fpTrAsWAxpjFVkzIz5MJjywS7B5/view?usp=sharing) (1 min).
+**Vídeo de la demo:** [ver en Google Drive](https://drive.google.com/file/d/1u03L26CoRLLq2B7LAzcY5chjo_Wsgz6W/view?usp=sharing) (1 min).
 
